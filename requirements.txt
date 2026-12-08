@@ -1,0 +1,8 @@
+# Pin exact versions (pip freeze) once the final model is chosen.
+numpy
+pandas
+scikit-learn
+matplotlib
+torch
+transformers
+jupyter
