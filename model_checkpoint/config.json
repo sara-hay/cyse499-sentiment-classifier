@@ -1,0 +1,5 @@
+{
+  "model_name": "distilbert-base-uncased",
+  "max_len": 256,
+  "threshold": 0.56
+}
